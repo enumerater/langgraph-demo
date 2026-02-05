@@ -2,8 +2,9 @@ from langchain.tools import tool
 from langchain.chat_models import init_chat_model
 
 from langchain_community.chat_models.tongyi import ChatTongyi
+import os
 
-model = ChatTongyi(dashscope_api_key="sk-9235729ad8454e65a4ab977be2528360")
+model = ChatTongyi(dashscope_api_key=os.environ["DASHSCOPE_API_KEY"])
 
 
 # Define tools

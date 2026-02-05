@@ -33,5 +33,7 @@ display(Image(agent.get_graph(xray=True).draw_mermaid_png()))
 from langchain.messages import HumanMessage
 messages = [HumanMessage(content="3加4等于多少。")]
 messages = agent.invoke({"messages": messages})
+
+print("LLM calls:", messages["messages"])
 for m in messages["messages"]:
     m.pretty_print()
